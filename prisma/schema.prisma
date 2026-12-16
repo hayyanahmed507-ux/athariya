@@ -1,0 +1,124 @@
+// سجل النيل - مخطط قاعدة البيانات
+// SQLite لا يفرض قيم الـ enum داخل القاعدة، لذا نتحقق منها في التطبيق (zod + Prisma Client).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum Governorate {
+  CAIRO
+  GIZA
+  QALYUBIA
+  ALEXANDRIA
+  BEHEIRA
+  KAFR_EL_SHEIKH
+  GHARBIA
+  MONUFIA
+  DAKAHLIA
+  DAMIETTA
+  SHARQIA
+  PORT_SAID
+  ISMAILIA
+  SUEZ
+  FAYOUM
+  BENI_SUEF
+  MINYA
+  ASYUT
+  SOHAG
+  QENA
+  LUXOR
+  ASWAN
+  RED_SEA
+  NORTH_SINAI
+  SOUTH_SINAI
+  MATROUH
+  NEW_VALLEY
+}
+
+enum Region {
+  DELTA
+  GREATER_CAIRO
+  UPPER_EGYPT
+  SINAI
+  WESTERN_DESERT
+}
+
+enum Era {
+  PHARAONIC
+  GRECO_ROMAN
+  COPTIC
+  ISLAMIC
+  TRADITIONAL_CRAFT
+}
+
+enum LandmarkStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  /// تجزئة bcrypt فقط، ولا تُخزن كلمة المرور الأصلية أبدًا
+  password  String
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+
+  submissions Landmark[]
+  stamps      Stamp[]
+}
+
+model Landmark {
+  id              String         @id @default(cuid())
+  title           String
+  governorate     Governorate
+  region          Region
+  era             Era
+  description     String
+  historicalStory String
+  latitude        Float
+  longitude       Float
+  imageUrl        String
+  audioText       String
+  /// نصف قطر تسجيل الزيارة بالأمتار (الواحات والقرى أوسع من الأثر المنفرد)
+  checkInRadiusM  Int            @default(1000)
+  status          LandmarkStatus @default(PENDING)
+  submittedById   String?
+  submittedBy     User?          @relation(fields: [submittedById], references: [id], onDelete: SetNull)
+  createdAt       DateTime       @default(now())
+
+  stamps Stamp[]
+
+  @@index([status, createdAt])
+  @@index([status, region])
+  @@index([status, governorate])
+  @@index([status, era])
+  @@index([submittedById])
+}
+
+/// ختم في جواز السفر السياحي الرقمي
+model Stamp {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  landmarkId    String
+  landmark      Landmark @relation(fields: [landmarkId], references: [id], onDelete: Cascade)
+  /// false عندما يُمنح الختم في وضع العرض دون التحقق من الموقع
+  verifiedByGps Boolean  @default(true)
+  earnedAt      DateTime @default(now())
+
+  @@unique([userId, landmarkId])
+  @@index([landmarkId])
+}
