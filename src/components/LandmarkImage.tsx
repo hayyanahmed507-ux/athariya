@@ -94,21 +94,26 @@ export function LandmarkImage({
 
   if (missing || failed === src) {
     const small = width <= 200;
+    // لكل معلم زاوية نقش ولون مختلفان قليلًا، فلا تتشابه البطاقات المولَّدة
+    const h = [...title].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const angle = (h % 6) * 30 + 15;
+    const tone = h % 3 === 0 ? "bg-nile-deep" : "bg-nile";
     return (
       <span
         role={alt ? "img" : undefined}
         aria-label={alt || undefined}
         aria-hidden={alt ? undefined : true}
-        className={`@container relative flex flex-col items-center justify-center gap-[3cqw] overflow-hidden bg-nile p-[5cqw] text-center text-parchment ${className}`}
+        style={{ backgroundImage: `repeating-linear-gradient(${angle}deg, transparent 0 14px, rgb(196 154 60 / 0.09) 14px 15px)` }}
+        className={`@container relative flex flex-col items-center justify-center gap-[3cqw] overflow-hidden ${tone} p-[5cqw] text-center text-parchment ${className}`}
       >
         <span className="pointer-events-none absolute inset-[3cqw] border border-gold/60" />
-        <svg viewBox="0 0 100 100" className={small ? "size-3/5 text-gold" : "h-[38%] text-gold"} fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
+        <svg viewBox="0 0 100 100" className={`shrink-0 text-gold ${small ? "size-3/5" : "size-[30cqw]"}`} fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
           {EMBLEMS[era] ?? EMBLEMS.PHARAONIC}
         </svg>
         {!small && (
           <>
-            <span className="line-clamp-2 max-w-full font-display text-[7cqw] leading-snug font-bold">{title}</span>
-            <span className="border border-gold px-[3cqw] text-[max(0.75rem,3.2cqw)] font-semibold text-gold">{governorate}</span>
+            <span className="line-clamp-2 max-w-full shrink-0 font-display text-[length:8.5cqw] leading-snug font-bold">{title}</span>
+            <span className="shrink-0 border border-gold px-[3cqw] text-[length:max(0.75rem,3.2cqw)] font-semibold text-gold">{governorate}</span>
           </>
         )}
       </span>
