@@ -1,8 +1,9 @@
 {
-  "name": "segel-el-nile",
+  "name": "athariya",
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "images": "tsx scripts/fetch-images.ts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -11,22 +12,33 @@
     "postinstall": "prisma generate",
     "test": "vitest run",
     "typecheck": "next typegen && tsc --noEmit",
-    "db:seed": "prisma db seed"
+    "db:seed": "prisma db seed",
+    "cloud:copy": "node scripts/copy-to-cloud.mjs"
   },
   "dependencies": {
-    "@prisma/adapter-better-sqlite3": "^7.10.1",
+    "@libsql/client": "^0.17.4",
+    "@prisma/adapter-libsql": "^7.10.1",
     "@prisma/client": "^7.10.1",
+    "@types/nodemailer": "^8.0.2",
+    "@vercel/blob": "^2.9.0",
     "bcryptjs": "^3.0.3",
     "dotenv": "^18.0.10",
     "jose": "^6.3.1",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.93.0",
+    "motion": "^15.0.3",
     "next": "16.5.2",
+    "nodemailer": "^10.6.7",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "react-leaflet": "^5.0.0",
     "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.12",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -39,9 +51,13 @@
     "vitest": "^5.1.2"
   },
   "allowScripts": {
-    "better-sqlite3@12.11.1": true,
     "prisma@7.10.1": true,
     "@prisma/engines@7.10.1": true,
     "esbuild@0.28.2": true
+  },
+  "overrides": {
+    "@vercel/cli-config": {
+      "zod": "^4.6.7"
+    }
   }
 }

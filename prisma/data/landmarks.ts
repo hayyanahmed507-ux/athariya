@@ -1,21 +1,23 @@
-import type { Era, Governorate } from "../../src/generated/prisma/enums";
-
 export interface SeedLandmark {
   id: string;
   title: string;
-  governorate: Governorate;
-  era: Era;
+  governorate: string;
+  era: string;
   latitude: number;
   longitude: number;
   checkInRadiusM: number;
   description: string;
   historicalStory: string;
   audioText: string;
+  isEndangered?: boolean;
+  supportTip?: string;
 }
 
 export const landmarks: SeedLandmark[] = [
   {
     id: "lm-tunis-pottery",
+    isEndangered: true,
+    supportTip: "زر الورش واشترِ من الخزافين أنفسهم، فكل قطعة تدعم متدربًا جديدًا.",
     title: "فخار قرية تونس",
     governorate: "FAYOUM",
     era: "TRADITIONAL_CRAFT",
@@ -42,6 +44,8 @@ export const landmarks: SeedLandmark[] = [
   },
   {
     id: "lm-akhmim-weaving",
+    isEndangered: true,
+    supportTip: "اشترِ قطعة منسوجة يدويًا من نساجي أخميم مباشرة، وعرّف بها من حولك.",
     title: "نسيج أخميم اليدوي",
     governorate: "SOHAG",
     era: "TRADITIONAL_CRAFT",
@@ -68,6 +72,8 @@ export const landmarks: SeedLandmark[] = [
   },
   {
     id: "lm-siwa-oasis",
+    isEndangered: true,
+    supportTip: "اختر الإقامة والمشغولات التي تعتمد على أهل الواحة، وادعم ترميم البيوت بالكرشيف.",
     title: "واحة سيوة وقلعة شالي",
     governorate: "MATROUH",
     era: "TRADITIONAL_CRAFT",
@@ -159,6 +165,8 @@ export const landmarks: SeedLandmark[] = [
   },
   {
     id: "lm-arish-embroidery",
+    isEndangered: true,
+    supportTip: "اشترِ المطرزات اليدوية من صانعاتها أو من الجمعيات الأهلية التي تعمل معهن.",
     title: "التطريز السيناوي بالعريش",
     governorate: "NORTH_SINAI",
     era: "TRADITIONAL_CRAFT",

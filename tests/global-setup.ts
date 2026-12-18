@@ -8,5 +8,8 @@ export default function setup() {
     env: { ...process.env, DATABASE_URL: "file:./test.db" },
     stdio: "pipe",
   });
-  return () => rmSync("test.db", { force: true });
+  return () => {
+    rmSync("test.db", { force: true });
+    rmSync("test-uploads", { recursive: true, force: true });
+  };
 }

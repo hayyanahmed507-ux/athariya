@@ -1,0 +1,791 @@
+{
+ "lm-egyptian-museum": {
+  "lat": 30.04778,
+  "lng": 31.23333,
+  "checked": true,
+  "image": "/images/places/lm-egyptian-museum.jpg",
+  "credit": "Holger Uwe Schmitt — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "1897_bis_1902_wurde_das_Ägyptische_Museum_in_Kairo_gebaut._04.jpg"
+ },
+ "lm-citadel-saladin": {
+  "lat": 30.02944,
+  "lng": 31.26139,
+  "checked": true,
+  "image": "/images/places/lm-citadel-saladin.jpg",
+  "credit": "Ahmed Al.Badawy from Cairo, Egypt — CC BY-SA 2.0 — ويكيميديا كومنز",
+  "file": "Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_قلعة_صلاح_الدين_الأيوبي_ومسجد_محمد_علي_-_Cairo_-_Egypt_-_17_04_2010_(4).jpg"
+ },
+ "lm-hanging-church": {
+  "lat": 30.0054,
+  "lng": 31.2301,
+  "checked": true,
+  "image": "/images/places/lm-hanging-church.jpg",
+  "credit": "Berthold Werner — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Kairo_Hanging_Church_BW_1.jpg"
+ },
+ "lm-ibn-tulun": {
+  "lat": 30.02889,
+  "lng": 31.24944,
+  "checked": true,
+  "image": "/images/places/lm-ibn-tulun.jpg",
+  "credit": "User:Berthold Werner — CC BY 3.0 — ويكيميديا كومنز",
+  "file": "Kairo_Ibn_Tulun_Moschee_BW_4.jpg"
+ },
+ "lm-al-azhar": {
+  "lat": 30.04571,
+  "lng": 31.26268,
+  "checked": true,
+  "image": "/images/places/lm-al-azhar.jpg",
+  "credit": "Wildoo78 — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Mosquée_Al-Azhar.jpg"
+ },
+ "lm-sultan-hassan": {
+  "lat": 30.0319,
+  "lng": 31.2567,
+  "checked": true,
+  "image": "/images/places/lm-sultan-hassan.jpg",
+  "credit": "Dennis G. Jarvis — CC BY-SA 2.0 — ويكيميديا كومنز",
+  "file": "Flickr_-_archer10_(Dennis)_-_Egypt-13A-061_(cropped).jpg"
+ },
+ "lm-khan-khalili": {
+  "lat": 30.0475,
+  "lng": 31.26222,
+  "checked": true,
+  "image": "/images/places/lm-khan-khalili.jpg",
+  "credit": "Heba otefy — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "خان_الخليلي_1.jpg"
+ },
+ "lm-abdeen-palace": {
+  "lat": 30.04167,
+  "lng": 31.24833,
+  "checked": true,
+  "image": "/images/places/lm-abdeen-palace.jpg",
+  "credit": "The original uploader was ThutmoseIII at English Wikipedia . — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Abdeen_Palace.jpg"
+ },
+ "lm-cairo-tower": {
+  "lat": 30.04583,
+  "lng": 31.22444,
+  "checked": true,
+  "image": "/images/places/lm-cairo-tower.jpg",
+  "credit": "Tasg123 — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Cairo towere.jpg"
+ },
+ "lm-baron-palace": {
+  "lat": 30.08667,
+  "lng": 31.33028,
+  "checked": true,
+  "image": "/images/places/lm-baron-palace.jpg",
+  "credit": "Bishoy Samuel — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "The_exterior_of_the_Baron_Empain_palace.jpg"
+ },
+ "lm-khayamiya": {
+  "image": "/images/places/lm-khayamiya.jpg",
+  "credit": "Hatem Moushir — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Tent_maker_in_Elkhiyamia_street_in_2017,_photo_by_Hatem_Moushir_2.jpg"
+ },
+ "lm-giza-pyramids": {
+  "lat": 29.97611,
+  "lng": 31.13278,
+  "checked": true,
+  "image": "/images/places/lm-giza-pyramids.jpg",
+  "credit": "KennyOMG — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Pyramids_of_the_Giza_Necropolis.jpg"
+ },
+ "lm-great-sphinx": {
+  "lat": 29.97526,
+  "lng": 31.13758,
+  "checked": true,
+  "image": "/images/places/lm-great-sphinx.jpg",
+  "credit": "Hesham Ebaid — CC0 — ويكيميديا كومنز",
+  "file": "Sphinx_with_the_third_pyramid.jpg"
+ },
+ "lm-saqqara": {
+  "lat": 29.8711,
+  "lng": 31.2167,
+  "checked": true,
+  "image": "/images/places/lm-saqqara.jpg",
+  "credit": "Olaf Tausch — CC BY 3.0 — ويكيميديا كومنز",
+  "file": "Sakkara_01.jpg"
+ },
+ "lm-memphis": {
+  "lat": 29.84944,
+  "lng": 31.255,
+  "checked": true,
+  "image": "/images/places/lm-memphis.jpg",
+  "credit": "No machine-readable author provided. Neithsabes assumed (based on copyright claims). — Public domain — ويكيميديا كومنز",
+  "file": "Memphis200401.JPG"
+ },
+ "lm-kerdasa": {
+  "lat": 30.03202,
+  "lng": 31.11045,
+  "checked": true
+ },
+ "lm-grand-egyptian-museum": {
+  "lat": 29.995,
+  "lng": 31.1193,
+  "checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Grand_Egyptian_Museum.jpg/960px-Grand_Egyptian_Museum.jpg",
+  "credit": "Mohamed abdelzaher — CC BY-SA 4.0 — ويكيميديا كومنز"
+ },
+ "lm-qanater": {
+  "lat": 30.1843,
+  "lng": 31.1166,
+  "checked": true,
+  "image": "/images/places/lm-qanater.jpg",
+  "credit": "Lekegian, G. — CC BY-SA 2.5 — ويكيميديا كومنز",
+  "file": "Nile_Barrage_(1906)_-_TIMEA.jpg"
+ },
+ "lm-mohamed-ali-shubra": {
+  "image": "/images/places/lm-mohamed-ali-shubra.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "File:ShubraPalaceFacade.jpg"
+ },
+ "lm-tell-atrib": {
+  "lat": 30.46667,
+  "lng": 31.18333,
+  "checked": true,
+  "image": "/images/places/lm-tell-atrib.jpg",
+  "credit": "fr:user:Sebi — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Relief_Athribis_02.jpg"
+ },
+ "lm-bibliotheca": {
+  "lat": 31.20889,
+  "lng": 29.90917,
+  "checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bibliotheca_Alexandrina_%28Alexandrie_biblioth%C3%A8que%29.jpg/960px-Bibliotheca_Alexandrina_%28Alexandrie_biblioth%C3%A8que%29.jpg",
+  "credit": "René Dinkel — CC0 — ويكيميديا كومنز"
+ },
+ "lm-pompeys-pillar": {
+  "lat": 31.1825,
+  "lng": 29.89642,
+  "checked": true,
+  "image": "/images/places/lm-pompeys-pillar.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "AlexSarapeionPompeysPillar.jpg"
+ },
+ "lm-catacombs": {
+  "lat": 31.17856,
+  "lng": 29.89295,
+  "checked": true,
+  "image": "/images/places/lm-catacombs.jpg",
+  "credit": "Bilal Detailz — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "...Catacombsa.jpg"
+ },
+ "lm-montaza": {
+  "lat": 31.2886,
+  "lng": 30.0159,
+  "checked": true,
+  "image": "/images/places/lm-montaza.jpg",
+  "credit": "Ashraf f. bakry — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Motazah_palace_-_Alexandria.jpg"
+ },
+ "lm-roman-theatre-alex": {
+  "lat": 31.19669,
+  "lng": 29.90564,
+  "checked": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Alexandrie_112004_02.jpg/960px-Alexandrie_112004_02.jpg",
+  "credit": "Neithsabes — CC BY-SA 3.0 — ويكيميديا كومنز"
+ },
+ "lm-abu-abbas": {
+  "lat": 31.20556,
+  "lng": 29.88222,
+  "checked": true,
+  "image": "/images/places/lm-abu-abbas.jpg",
+  "credit": "Argenberg — CC BY 2.0 — ويكيميديا كومنز",
+  "file": "2007-05-043.jpg"
+ },
+ "lm-wadi-natrun": {
+  "lat": 30.29139,
+  "lng": 30.47611,
+  "checked": true,
+  "image": "/images/places/lm-wadi-natrun.jpg",
+  "credit": "Berthold Werner — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Macarius_Kloster_BW_1.jpg"
+ },
+ "lm-damanhour-opera": {
+  "lat": 31.03611,
+  "lng": 30.46944,
+  "checked": true,
+  "image": "/images/places/lm-damanhour-opera.jpg",
+  "credit": "Mohammed Moussa — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "File:دار_أوبرا_دمنهور.jpg"
+ },
+ "lm-buto": {
+  "lat": 31.19639,
+  "lng": 30.74472,
+  "checked": true,
+  "image": "/images/places/lm-buto.jpg",
+  "credit": "Faris knight — CC0 — ويكيميديا كومنز",
+  "file": "Ruins_of_mudbrick_buildings_on_the_northern_mound_of_Buto-Desouk.jpg"
+ },
+ "lm-sidi-desouki": {
+  "image": "/images/places/lm-sidi-desouki.jpg",
+  "credit": "Faris knight — CC0 — ويكيميديا كومنز",
+  "file": "File:St._Ibrahim_El-Desouki_Mosque-Desouk.JPG"
+ },
+ "lm-burullus": {
+  "lat": 31.48333,
+  "lng": 30.86667,
+  "checked": true,
+  "image": "/images/places/lm-burullus.jpg",
+  "credit": "Mohamed Mostafa Abdelraheem — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "File:Burullus Lake sunset.jpg"
+ },
+ "lm-ahmed-badawi": {},
+ "lm-samanoud": {},
+ "lm-sa-el-hagar": {
+  "lat": 30.96472,
+  "lng": 30.76833,
+  "checked": true
+ },
+ "lm-quesna": {
+  "lat": 30.56418,
+  "lng": 31.15722,
+  "checked": true
+ },
+ "lm-denshawai": {
+  "image": "/images/places/lm-denshawai.jpg",
+  "credit": "GRANGER - Historical Picture Archive — Public domain — ويكيميديا كومنز",
+  "file": "Denshawai_incident_(cropped).jpg",
+  "lat": 30.60194,
+  "lng": 30.85361,
+  "checked": true
+ },
+ "lm-sakiet-sajjad": {},
+ "lm-dar-ibn-luqman": {
+  "image": "/images/places/lm-dar-ibn-luqman.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "File:MansuraLuqmanEntrance.jpg"
+ },
+ "lm-mendes": {
+  "lat": 30.95833,
+  "lng": 31.51583,
+  "checked": true,
+  "image": "/images/places/lm-mendes.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "TellRubaLandscape.jpg"
+ },
+ "lm-mansoura": {
+  "lat": 31.05,
+  "lng": 31.38333,
+  "checked": true,
+  "image": "/images/places/lm-mansoura.jpg",
+  "credit": "غير مذكور — Public domain — ويكيميديا كومنز",
+  "file": "Al_Mansourah,_Om_Kalthoum_Sq.jpg"
+ },
+ "lm-damietta-furniture": {
+  "lat": 31.41667,
+  "lng": 31.82139,
+  "checked": true
+ },
+ "lm-amr-damietta": {
+  "image": "/images/places/lm-amr-damietta.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "File:DumyatElAsMosqueFacade.jpg"
+ },
+ "lm-ras-el-bar": {
+  "lat": 31.5125,
+  "lng": 31.82556,
+  "checked": true,
+  "image": "/images/places/lm-ras-el-bar.jpg",
+  "credit": "Mohamedwardany — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "فنار_راس_البر_بمحافظة_دمياط.jpg"
+ },
+ "lm-canal-authority": {
+  "lat": 31.2625,
+  "lng": 32.30611,
+  "checked": true,
+  "image": "/images/places/lm-canal-authority.jpg",
+  "credit": "Alaa Kora — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Suez Canal Authority From the fairy.png"
+ },
+ "lm-port-said-lighthouse": {
+  "lat": 31.26389,
+  "lng": 32.31167,
+  "checked": true,
+  "image": "/images/places/lm-port-said-lighthouse.jpg",
+  "credit": "Michael Tyler — CC BY-SA 2.0 — ويكيميديا كومنز",
+  "file": "Egypt-IMG_0960.jpg"
+ },
+ "lm-port-said-museum": {
+  "image": "/images/places/lm-port-said-museum.jpg",
+  "credit": "Ahmed.m.hanfy — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "File:طائرة_ميج_15.jpg"
+ },
+ "lm-ismailia-museum": {},
+ "lm-lesseps-house": {
+  "lat": 30.58333,
+  "lng": 32.26667,
+  "checked": true
+ },
+ "lm-simsimiyya": {
+  "image": "/images/places/lm-simsimiyya.jpg",
+  "credit": "Jean-Pierre Dalbéra from Paris, France — CC BY 2.0 — ويكيميديا كومنز",
+  "file": "Joueur_de_Simsimiyya_(Institut_du_Monde_Arabe,_Paris)_(8237760204).jpg"
+ },
+ "lm-suez-canal": {
+  "image": "/images/places/lm-suez-canal.jpg",
+  "credit": "Vyacheslav Argenberg from Seattle, WA, USA — CC BY 2.0 — ويكيميديا كومنز",
+  "file": "Conti Singa (ship, 1996) 001.jpg"
+ },
+ "lm-suez-museum": {
+  "lat": 29.96667,
+  "lng": 32.55,
+  "checked": true,
+  "image": "/images/places/lm-suez-museum.jpg",
+  "credit": "Roland Unger — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "File:SuezNationalMuseum.jpg"
+ },
+ "lm-ain-sokhna": {
+  "lat": 29.6,
+  "lng": 32.3167,
+  "checked": true,
+  "image": "/images/places/lm-ain-sokhna.jpg",
+  "credit": "Ahmadpontymageed — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Ain_sokhna_porto.jpg"
+ },
+ "lm-tanis": {
+  "lat": 30.97694,
+  "lng": 31.88,
+  "checked": true,
+  "image": "/images/places/lm-tanis.jpg",
+  "credit": "Original uploader was Markh at en.wikipedia — Public domain — ويكيميديا كومنز",
+  "file": "Ruins_of_Tanis.jpg"
+ },
+ "lm-bubastis": {
+  "lat": 30.57278,
+  "lng": 31.51,
+  "checked": true,
+  "image": "/images/places/lm-bubastis.jpg",
+  "credit": "Einsamer Schütze — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Bubastis_011.JPG"
+ },
+ "lm-pi-ramesses": {
+  "lat": 30.79889,
+  "lng": 31.83583,
+  "checked": true,
+  "image": "/images/places/lm-pi-ramesses.jpg",
+  "credit": "Iri-en-achti — Public domain — ويكيميديا كومنز",
+  "file": "Kolossalstatue_Qantir.JPG"
+ },
+ "lm-bardawil": {
+  "lat": 31.19048,
+  "lng": 33.16223,
+  "checked": true,
+  "image": "/images/places/lm-bardawil.jpg",
+  "credit": "MEDASSET — CC BY-SA 2.0 — ويكيميديا كومنز",
+  "file": "2012 Bardawil (Egypt).jpg"
+ },
+ "lm-pelusium": {
+  "lat": 31.04167,
+  "lng": 32.545,
+  "checked": true
+ },
+ "lm-arish-fort": {
+  "lat": 31.13207,
+  "lng": 33.80338,
+  "checked": true,
+  "image": "/images/places/lm-arish-fort.jpg",
+  "credit": "Hesham Farouk Ragab — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "نخيل_العريش.jpg"
+ },
+ "lm-mount-sinai": {
+  "lat": 28.53942,
+  "lng": 33.97542,
+  "checked": true,
+  "image": "/images/places/lm-mount-sinai.jpg",
+  "credit": "Gerd Eichmann — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Mount_Sinai_from_the_southwest.jpg"
+ },
+ "lm-ras-mohammed": {
+  "lat": 27.7694,
+  "lng": 34.2097,
+  "checked": true,
+  "image": "/images/places/lm-ras-mohammed.jpg",
+  "credit": "Mahmoud E. Abd El Aziz — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "بوابات_محميه_راس_محمد.png"
+ },
+ "lm-serabit": {
+  "lat": 29.03667,
+  "lng": 33.45917,
+  "checked": true,
+  "image": "/images/places/lm-serabit.jpg",
+  "credit": "Einsamer Schütze — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Serabit_el-Chadim_019.JPG"
+ },
+ "lm-dahab": {
+  "lat": 28.49306,
+  "lng": 34.50472,
+  "checked": true,
+  "image": "/images/places/lm-dahab.jpg",
+  "credit": "No machine-readable author provided. Nowic assumed (based on copyright claims). — Public domain — ويكيميديا كومنز",
+  "file": "File:Blue_Hole_2005.JPG"
+ },
+ "lm-wadi-hitan": {
+  "lat": 29.33333,
+  "lng": 30.18333,
+  "checked": true,
+  "image": "/images/places/lm-wadi-hitan.jpg",
+  "credit": "AhmedMosaad — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "The_whales_fossils_at_Wadi_El-Hitan,_Egypt_2017.jpg"
+ },
+ "lm-qarun": {
+  "image": "/images/places/lm-qarun.jpg",
+  "credit": "Hussain92 — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "File:Fayum.JPG",
+  "lat": 29.47222,
+  "lng": 30.61417,
+  "checked": true
+ },
+ "lm-wadi-rayan": {
+  "lat": 29.14778,
+  "lng": 30.3925,
+  "checked": true,
+  "image": "/images/places/lm-wadi-rayan.jpg",
+  "credit": "Mohamed Ouda — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Wadi_El-Rayyan,_Fayoum,_Egypt_(3).jpg"
+ },
+ "lm-hawara": {
+  "lat": 29.27417,
+  "lng": 30.89889,
+  "checked": true,
+  "image": "/images/places/lm-hawara.jpg",
+  "credit": "Axel Seedorff (user Aoswch ) — CC BY-SA 2.0 de — ويكيميديا كومنز",
+  "file": "File:Hawara.jpg"
+ },
+ "lm-karanis": {
+  "lat": 29.51778,
+  "lng": 30.90333,
+  "checked": true,
+  "image": "/images/places/lm-karanis.jpg",
+  "credit": "Einsamer Schütze — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Karanis 003.JPG"
+ },
+ "lm-meidum": {
+  "lat": 29.38806,
+  "lng": 31.15694,
+  "checked": true,
+  "image": "/images/places/lm-meidum.jpg",
+  "credit": "Kurohito — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Meidoum03.jpg"
+ },
+ "lm-ihnasya": {
+  "lat": 29.08556,
+  "lng": 30.93444,
+  "checked": true
+ },
+ "lm-sannur": {},
+ "lm-beni-hasan": {
+  "lat": 27.93139,
+  "lng": 30.87528,
+  "checked": true,
+  "image": "/images/places/lm-beni-hasan.jpg",
+  "credit": "Markh at English Wikipedia — Public domain — ويكيميديا كومنز",
+  "file": "Exterior_view_of_tombs_of_Khety_and_Barquet_III.JPG"
+ },
+ "lm-amarna": {
+  "lat": 27.64528,
+  "lng": 30.89639,
+  "checked": true,
+  "image": "/images/places/lm-amarna.jpg",
+  "credit": "en:User:Markh — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Small_aten_temple.jpg"
+ },
+ "lm-jabal-el-tair": {},
+ "lm-mallawi": {
+  "lat": 27.73556,
+  "lng": 30.84444,
+  "checked": true,
+  "image": "/images/places/lm-mallawi.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "MallawiMuseum.jpg"
+ },
+ "lm-deir-muharraq": {
+  "image": "/images/places/lm-deir-muharraq.jpg",
+  "credit": "Tour Mana Ali — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "File:الدير_المحرق_-_القوصية_-_أسيوط_-_مصر_-_Addeir_Almoharraq_-_AlQussia_-_Assiut_-_Egypt.JPG",
+  "lat": 27.3853,
+  "lng": 30.7792,
+  "checked": true
+ },
+ "lm-durunka": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/DeirDurunkaEntrance.jpg/960px-DeirDurunkaEntrance.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "lat": 27.11139,
+  "lng": 31.16667,
+  "checked": true
+ },
+ "lm-tally": {},
+ "lm-meir": {
+  "lat": 27.40889,
+  "lng": 30.71056,
+  "checked": true,
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/MeirAGroupTombs.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز"
+ },
+ "lm-abydos": {
+  "lat": 26.185,
+  "lng": 31.91889,
+  "checked": true,
+  "image": "/images/places/lm-abydos.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "AbydosFacade.jpg"
+ },
+ "lm-red-monastery": {
+  "lat": 26.55493,
+  "lng": 31.61969,
+  "checked": true,
+  "image": "/images/places/lm-red-monastery.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "RedMonasteryCourt.jpg"
+ },
+ "lm-white-monastery": {
+  "lat": 26.53476,
+  "lng": 31.64569,
+  "checked": true,
+  "image": "/images/places/lm-white-monastery.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "WhiteMonasteryCourtEast.jpg"
+ },
+ "lm-naqada": {
+  "lat": 25.9,
+  "lng": 32.71667,
+  "checked": true
+ },
+ "lm-nag-hammadi": {
+  "image": "/images/places/lm-nag-hammadi.jpg",
+  "credit": "Unknown author Unknown author — Public domain — ويكيميديا كومنز",
+  "file": "El_Evangelio_de_Tomás-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png"
+ },
+ "lm-qena-pottery": {
+  "lat": 26.16667,
+  "lng": 32.71667,
+  "checked": true
+ },
+ "lm-karnak": {
+  "lat": 25.7183,
+  "lng": 32.6583,
+  "checked": true,
+  "image": "/images/places/lm-karnak.jpg",
+  "credit": "René Hourdry — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Temple_de_Louxor_68.jpg"
+ },
+ "lm-luxor-temple": {
+  "lat": 25.7,
+  "lng": 32.63917,
+  "checked": true,
+  "image": "/images/places/lm-luxor-temple.jpg",
+  "credit": "Holger Uwe Schmitt — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg"
+ },
+ "lm-valley-kings": {
+  "lat": 25.74083,
+  "lng": 32.60222,
+  "checked": true,
+  "image": "/images/places/lm-valley-kings.jpg",
+  "credit": "Fotograf/Photographer: Peter J. Bubenik (1995) — CC BY-SA 2.0 — ويكيميديا كومنز",
+  "file": "Luxor,_Tal_der_Könige_(1995,_860x605).jpg"
+ },
+ "lm-hatshepsut": {
+  "lat": 25.73828,
+  "lng": 32.60658,
+  "checked": true,
+  "image": "/images/places/lm-hatshepsut.jpg",
+  "credit": "Diego Delso — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg"
+ },
+ "lm-memnon": {
+  "lat": 25.72056,
+  "lng": 32.61056,
+  "checked": true,
+  "image": "/images/places/lm-memnon.jpg",
+  "credit": "MusikAnimal — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Colossi_of_Memnon_May_2015_2.JPG"
+ },
+ "lm-medinet-habu": {
+  "lat": 25.71972,
+  "lng": 32.60083,
+  "checked": true,
+  "image": "/images/places/lm-medinet-habu.jpg",
+  "credit": "Diego Delso — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Templo_funerario_de_Ramsés_III,_Luxor,_Egipto,_2022-04-03,_DD_22.jpg"
+ },
+ "lm-habu-alabaster": {},
+ "lm-abu-simbel": {
+  "lat": 22.33694,
+  "lng": 31.62556,
+  "checked": true,
+  "image": "/images/places/lm-abu-simbel.jpg",
+  "credit": "youssef_alam — CC BY 3.0 — ويكيميديا كومنز",
+  "file": "Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg"
+ },
+ "lm-philae": {
+  "lat": 24.02083,
+  "lng": 32.88944,
+  "checked": true,
+  "image": "/images/places/lm-philae.jpg",
+  "credit": "Holger Uwe Schmitt — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_höher_gelegene_Insel_Agilka_versetzt._01.jpg"
+ },
+ "lm-kom-ombo": {
+  "lat": 24.45194,
+  "lng": 32.92806,
+  "checked": true,
+  "image": "/images/places/lm-kom-ombo.jpg",
+  "credit": "Olaf Tausch — CC BY 3.0 — ويكيميديا كومنز",
+  "file": "Kom_Ombo_Portal_04.jpg"
+ },
+ "lm-edfu": {
+  "lat": 24.97778,
+  "lng": 32.87333,
+  "checked": true,
+  "image": "/images/places/lm-edfu.jpg",
+  "credit": "Patrick.reb — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Temple_Edfou_Egypte.jpg"
+ },
+ "lm-high-dam": {
+  "lat": 23.97056,
+  "lng": 32.87778,
+  "checked": true,
+  "image": "/images/places/lm-high-dam.jpg",
+  "credit": "Silar — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "02010 05878 Aswan High Dam.jpg"
+ },
+ "lm-unfinished-obelisk": {
+  "lat": 24.07689,
+  "lng": 32.89545,
+  "checked": true,
+  "image": "/images/places/lm-unfinished-obelisk.jpg",
+  "credit": "Diego Delso — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Obelisco_inacabado,_Asuán,_Egipto,_2022-04-01,_DD_153.jpg"
+ },
+ "lm-st-anthony": {
+  "image": "/images/places/lm-st-anthony.jpg",
+  "credit": "The original uploader was LorisRomito at Italian Wikipedia . — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "MonasteroAntonio2.jpg",
+  "lat": 28.92389,
+  "lng": 32.35028,
+  "checked": true
+ },
+ "lm-st-paul": {
+  "lat": 28.84667,
+  "lng": 32.55167,
+  "checked": true,
+  "image": "/images/places/lm-st-paul.jpg",
+  "credit": "LorisRomito at Italian Wikipedia — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "MonasteroPaolo4.jpg"
+ },
+ "lm-giftun": {
+  "lat": 27.21667,
+  "lng": 33.93333,
+  "checked": true,
+  "image": "/images/places/lm-giftun.jpg",
+  "credit": "user:vberger — Public domain — ويكيميديا كومنز",
+  "file": "Giftun_Soraya01.JPG"
+ },
+ "lm-quseir-fort": {
+  "lat": 26.10389,
+  "lng": 34.28111,
+  "checked": true,
+  "image": "/images/places/lm-quseir-fort.jpg",
+  "credit": "Amr F.Nagy — Public domain — ويكيميديا كومنز",
+  "file": "File:El_Quseir_Fort_(80380).jpg"
+ },
+ "lm-mons-claudianus": {
+  "lat": 26.80917,
+  "lng": 33.48694,
+  "checked": true,
+  "image": "/images/places/lm-mons-claudianus.jpg",
+  "credit": "Хрюша — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "MonsClaudianus02_83.jpg"
+ },
+ "lm-hibis": {
+  "lat": 25.47694,
+  "lng": 30.55611,
+  "checked": true,
+  "image": "/images/places/lm-hibis.jpg",
+  "credit": "RolandUnger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "HibisComplete.jpg"
+ },
+ "lm-bagawat": {},
+ "lm-white-desert": {
+  "lat": 27.27734,
+  "lng": 28.20044,
+  "checked": true,
+  "image": "/images/places/lm-white-desert.jpg",
+  "credit": "L-BBE — CC BY 3.0 — ويكيميديا كومنز",
+  "file": "Al_Farafrah,_New_Valley_Governorate,_Egypt_-_panoramio_(21).jpg"
+ },
+ "lm-al-qasr": {},
+ "lm-kharga-crafts": {
+  "lat": 25.43833,
+  "lng": 30.55833,
+  "checked": true
+ },
+ "lm-el-alamein": {
+  "image": "/images/places/lm-el-alamein.jpg",
+  "credit": "New Zealand Defence Force from Wellington, New Zealand — CC BY 2.0 — ويكيميديا كومنز",
+  "file": "File:20121019 AK W105465 0001.JPG - Flickr - NZ Defence Force (2).jpg"
+ },
+ "lm-cleopatra-beach": {
+  "image": "/images/places/lm-cleopatra-beach.jpg",
+  "credit": "Imannaguib7 — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "20191112_165747jpg.jpg"
+ },
+ "lm-shali": {
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Shali_fortress_%2856717%29.jpg/960px-Shali_fortress_%2856717%29.jpg",
+  "credit": "Amr F.Nagy — Public domain — ويكيميديا كومنز",
+  "lat": 29.20139,
+  "lng": 25.51917,
+  "checked": true
+ },
+ "lm-oracle-temple": {},
+ "lm-tunis-pottery": {},
+ "lm-muizz-street": {},
+ "lm-akhmim-weaving": {},
+ "lm-dendera-temple": {
+  "image": "/images/places/lm-dendera-temple.jpg",
+  "credit": "Ijanderson977 — Public domain — ويكيميديا كومنز",
+  "file": "Dendera_7_977.PNG"
+ },
+ "lm-siwa-oasis": {
+  "image": "/images/places/lm-siwa-oasis.jpg",
+  "credit": "Adelbayoumi — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "يوم_جديد.jpg"
+ },
+ "lm-nubian-village": {
+  "image": "/images/places/lm-nubian-village.jpg",
+  "credit": "Hatem Moushir — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "File:Gharb_Seheil_by_Hatem_Moushir_27.JPG"
+ },
+ "lm-saint-catherine": {
+  "image": "/images/places/lm-saint-catherine.jpg",
+  "credit": "Berthold Werner — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "Katharinenkloster_Sinai_BW_2.jpg",
+  "lat": 28.55583,
+  "lng": 33.97556,
+  "checked": true
+ },
+ "lm-rashid": {
+  "image": "/images/places/lm-rashid.jpg",
+  "credit": "Roland Unger — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "RashidNorth.jpg"
+ },
+ "lm-qaitbay-citadel": {
+  "image": "/images/places/lm-qaitbay-citadel.jpg",
+  "credit": "Aymanrefaat09 — CC BY-SA 3.0 — ويكيميديا كومنز",
+  "file": "A front view of Citadel of Qaitbay.jpg"
+ },
+ "lm-tuna-el-gebel": {
+  "image": "/images/places/lm-tuna-el-gebel.jpg",
+  "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Hathor_capitals_with_demotic_script,_sculptor_models,_Ptolemaic_period,_323-230_BCE,_from_Egypt._Neues_Museum.jpg"
+ },
+ "lm-dahshur": {
+  "image": "/images/places/lm-dahshur.jpg",
+  "credit": "Daniel Mayer — CC BY-SA 4.0 — ويكيميديا كومنز",
+  "file": "Dahshur_-_Red_Pyramid_-_Tourist_policemen_on_camel.JPG"
+ },
+ "lm-arish-embroidery": {}
+}

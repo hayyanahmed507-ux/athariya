@@ -1,4 +1,4 @@
-// سجل النيل - مخطط قاعدة البيانات
+// آثاريا - مخطط قاعدة البيانات
 // SQLite لا يفرض قيم الـ enum داخل القاعدة، لذا نتحقق منها في التطبيق (zod + Prisma Client).
 
 generator client {
@@ -15,50 +15,12 @@ enum Role {
   ADMIN
 }
 
-enum Governorate {
-  CAIRO
-  GIZA
-  QALYUBIA
-  ALEXANDRIA
-  BEHEIRA
-  KAFR_EL_SHEIKH
-  GHARBIA
-  MONUFIA
-  DAKAHLIA
-  DAMIETTA
-  SHARQIA
-  PORT_SAID
-  ISMAILIA
-  SUEZ
-  FAYOUM
-  BENI_SUEF
-  MINYA
-  ASYUT
-  SOHAG
-  QENA
-  LUXOR
-  ASWAN
-  RED_SEA
-  NORTH_SINAI
-  SOUTH_SINAI
-  MATROUH
-  NEW_VALLEY
-}
-
 enum Region {
   DELTA
   GREATER_CAIRO
   UPPER_EGYPT
   SINAI
   WESTERN_DESERT
-}
-
-enum Era {
-  PHARAONIC
-  GRECO_ROMAN
-  COPTIC
-  ISLAMIC
-  TRADITIONAL_CRAFT
 }
 
 enum LandmarkStatus {
@@ -75,22 +37,48 @@ model User {
   password  String
   role      Role     @default(USER)
   createdAt DateTime @default(now())
+  /// وقت تأكيد البريد بالرابط المرسل إليه، أو null إن لم يؤكَّد
+  emailVerifiedAt DateTime?
 
   submissions Landmark[]
+  authTokens  AuthToken[]
+  /// صورة الحساب المرفوعة، أو null
+  avatarUrl   String?
   stamps      Stamp[]
+  awards      Award[]
+}
+
+/// رابط يُرسل بالبريد: تأكيد البريد أو استعادة كلمة المرور. نخزن تجزئته فقط
+model AuthToken {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind      String
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId, kind])
 }
 
 model Landmark {
   id              String         @id @default(cuid())
   title           String
-  governorate     Governorate
+  governorate     String
+  governorateRef  Governorate    @relation(fields: [governorate], references: [code])
   region          Region
-  era             Era
+  era             String
+  eraRef          Era            @relation(fields: [era], references: [code])
   description     String
   historicalStory String
   latitude        Float
   longitude       Float
   imageUrl        String
+  imageCredit     String?
+  isEndangered    Boolean        @default(false)
+  supportTip      String?
+  /// المعلم المؤرشف يختفي من الموقع وتبقى أختامه في جوازات الزوار
+  archivedAt      DateTime?
   audioText       String
   /// نصف قطر تسجيل الزيارة بالأمتار (الواحات والقرى أوسع من الأثر المنفرد)
   checkInRadiusM  Int            @default(1000)
@@ -106,6 +94,9 @@ model Landmark {
   @@index([status, governorate])
   @@index([status, era])
   @@index([submittedById])
+  @@index([status])
+  @@index([governorate])
+  @@index([era])
 }
 
 /// ختم في جواز السفر السياحي الرقمي
@@ -121,4 +112,77 @@ model Stamp {
 
   @@unique([userId, landmarkId])
   @@index([landmarkId])
+}
+
+/// المحافظات والعصور تُدار من لوحة التحكم
+model Governorate {
+  code      String     @id
+  name      String     @unique
+  region    Region
+  latitude  Float
+  longitude Float
+  landmarks Landmark[]
+}
+
+model Era {
+  code      String     @id
+  name      String     @unique
+  period    String     @default("")
+  blurb     String     @default("")
+  /// أحد الرسوم الخمسة الجاهزة للأيقونة والصورة المؤقتة
+  art       String     @default("PHARAONIC")
+  sortOrder Int        @default(0)
+  landmarks Landmark[]
+}
+
+/// وسام ناله المستخدم، ويبقى له حتى لو أضيفت معالم جديدة لاحقًا
+model Award {
+  id       String    @id @default(cuid())
+  userId   String
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badgeId  String
+  earnedAt DateTime  @default(now())
+  /// null حتى يشاهد المستخدم احتفال الفوز
+  seenAt   DateTime?
+
+  @@unique([userId, badgeId])
+}
+
+enum BadgeRule {
+  STAMPS
+  GOVERNORATES
+  ENDANGERED
+  GOVERNORATE
+  REGION
+  ERA
+  PLACE
+  ALL
+}
+
+/// تعريف الأوسمة، يديره المشرف
+model Badge {
+  id        String    @id @default(cuid())
+  title     String
+  how       String
+  motif     String
+  rule      BadgeRule
+  /// رمز الإقليم أو العصر أو معرّف المكان حسب القاعدة
+  target    String?
+  count     Int       @default(1)
+  active    Boolean   @default(true)
+  sortOrder Int       @default(0)
+}
+
+/// ألقاب الرحّالة حسب عدد الأختام
+model Rank {
+  id        String @id @default(cuid())
+  name      String @unique
+  minStamps Int    @unique
+}
+
+/// عداد المحاولات لكل مفتاح (بريد أو عنوان أو مستخدم) حتى وقت انتهائه بالمللي ثانية
+model RateLimit {
+  key     String @id
+  count   Int
+  resetAt Float
 }

@@ -18,6 +18,7 @@ export default defineConfig({
       DATABASE_URL: "file:./test.db",
       SESSION_SECRET: "test-only-secret-0123456789-abcdefghij",
       DEMO_CHECKIN: "false",
+      UPLOAD_DIR: "test-uploads",
     },
   },
 });

@@ -47,3 +47,6 @@ next-env.d.ts
 /src/generated/
 *.db
 *.db-journal
+
+# admin and visitor uploads
+/uploads/

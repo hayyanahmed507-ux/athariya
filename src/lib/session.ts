@@ -2,7 +2,7 @@ import "server-only";
 import { jwtVerify, SignJWT } from "jose";
 import { cookies } from "next/headers";
 
-export const SESSION_COOKIE = "segel_session";
+export const SESSION_COOKIE = "athariya_session";
 const MAX_AGE_SECONDS = 60 * 60 * 24 * 7;
 
 function secretKey() {

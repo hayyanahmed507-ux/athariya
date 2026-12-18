@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { AppError } from "@/lib/errors";
 import { prisma } from "@/lib/prisma";
+import { mailEnabled } from "@/lib/mail";
 import { readSessionUserId } from "@/lib/session";
 
 // المستخدم الحالي من قاعدة البيانات (بدون كلمة المرور)، أو null للزائر.
@@ -16,6 +17,15 @@ export const getCurrentUser = cache(async () => {
 export async function requireUser() {
   const user = await getCurrentUser();
   if (!user) throw new AppError("UNAUTHENTICATED", "يجب تسجيل الدخول أولًا");
+  return user;
+}
+
+// يشترط بريدًا مؤكدًا. لا يُطلب إلا إذا كان الموقع يرسل بريدًا، وإلا لا سبيل إلى التأكيد
+export async function requireVerifiedUser() {
+  const user = await requireUser();
+  if (mailEnabled() && !user.emailVerifiedAt) {
+    throw new AppError("FORBIDDEN", "أكّد بريدك الإلكتروني أولًا. أرسلنا لك رابطًا عند التسجيل");
+  }
   return user;
 }
 
